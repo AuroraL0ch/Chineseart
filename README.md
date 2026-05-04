@@ -82,6 +82,7 @@ Chineseart/
 ```bash
 pip install py2neo langchain beautifulsoup4 requests torch transformers pillow numpy scikit-learn sentence-transformers flask opencv-python ansi2html dotenv rich FastSAM ultralytics pandas
 ```
+11111
 
 #### 1.2 配置Neo4j数据库
 
